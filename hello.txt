@@ -15,3 +15,5 @@ Working in login-feature branch.
 This line exists only in login-feature branch.
 
 Login feature reviewed by QA.
+Login feature completed.
+Profile feature completed.
