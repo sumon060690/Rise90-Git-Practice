@@ -5,3 +5,13 @@ day 1 is completed
 This is my challenge I will be a SQA Engineer
 Working in login-feature branch
 This line exists only in login-feature branch.
+
+Hello Rise90
+I am learning Git.
+Today day 2
+day 1 is completed
+This is my challenge I will be a SQA Engineer
+Working in login-feature branch.
+This line exists only in login-feature branch.
+
+Login feature completed.
